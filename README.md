@@ -1,10 +1,18 @@
-- 👋 Hi, I’m @joseatw12
-- 👀 I’m interested in Tech, Finance, Music, Sports
-- 🫡 I’m looking to collaborate on Machine Learning Projects
-- 📫 How to reach me: jxa1648@miami.edu
-- ⚡ Fun fact: My favorite movie all time is Interstellar
+# Hi, I'm Jose Quintero 👋
 
-<!---
-joseatw12/joseatw12 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Technical Support Specialist at RugGear and Computer Science student at the University of Miami (graduating December 2026). Based in Miami, bilingual in English and Spanish.
+
+I like problems where software meets real devices and real people: Android device testing, API integrations and applied AI.
+
+## Featured work
+- [Interactive 3D Portfolio](https://joseatw12.github.io/jose-quintero-3d-showcase/): a 3D web showcase of my work
+- [Local vs. Cloud AI Model Benchmark](https://github.com/joseatw12/local-vs-cloud-ai-benchmark): 20 graded tasks to see if a local model can replace a subscription
+- [Multi-Agent Personal Assistant](https://github.com/joseatw12/multi-agent-personal-assistant): my own team of AI agents, with approval before anything is sent or bought
+- [Prostate Cancer Predictor](https://github.com/joseatw12/prostate-cancer-predictor): a Python and Streamlit machine learning demo
+- Clinical Trial Contract Analyzer (private code): Python, FastAPI, Claude API and OCR
+
+## Toolbox
+Python · Java · JavaScript · SQL · FastAPI · Docker · Linux · Git · ADB
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/joseq-tech/)
